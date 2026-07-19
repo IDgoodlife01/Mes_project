@@ -1,0 +1,11 @@
+{
+  "files": {
+    "main.js": "/static/js/main.e7d42fa2.js",
+    "static/media/rammura_logo.jpg": "/static/media/rammura_logo.f1a79aac85e69d841f20.jpg",
+    "index.html": "/index.html",
+    "main.e7d42fa2.js.map": "/static/js/main.e7d42fa2.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.e7d42fa2.js"
+  ]
+}

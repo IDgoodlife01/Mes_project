@@ -1,0 +1,15 @@
+C:\Users\admin\Desktop\mes-project\mes_equipment\bin\Debug\net8.0\mes_equipment.exe
+C:\Users\admin\Desktop\mes-project\mes_equipment\bin\Debug\net8.0\mes_equipment.deps.json
+C:\Users\admin\Desktop\mes-project\mes_equipment\bin\Debug\net8.0\mes_equipment.runtimeconfig.json
+C:\Users\admin\Desktop\mes-project\mes_equipment\bin\Debug\net8.0\mes_equipment.dll
+C:\Users\admin\Desktop\mes-project\mes_equipment\bin\Debug\net8.0\mes_equipment.pdb
+C:\Users\admin\Desktop\mes-project\mes_equipment\obj\Debug\net8.0\mes_equipment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\mes-project\mes_equipment\obj\Debug\net8.0\mes_equipment.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\mes-project\mes_equipment\obj\Debug\net8.0\mes_equipment.AssemblyInfo.cs
+C:\Users\admin\Desktop\mes-project\mes_equipment\obj\Debug\net8.0\mes_equipment.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\mes-project\mes_equipment\obj\Debug\net8.0\mes_equipment.sourcelink.json
+C:\Users\admin\Desktop\mes-project\mes_equipment\obj\Debug\net8.0\mes_equipment.dll
+C:\Users\admin\Desktop\mes-project\mes_equipment\obj\Debug\net8.0\refint\mes_equipment.dll
+C:\Users\admin\Desktop\mes-project\mes_equipment\obj\Debug\net8.0\mes_equipment.pdb
+C:\Users\admin\Desktop\mes-project\mes_equipment\obj\Debug\net8.0\mes_equipment.genruntimeconfig.cache
+C:\Users\admin\Desktop\mes-project\mes_equipment\obj\Debug\net8.0\ref\mes_equipment.dll

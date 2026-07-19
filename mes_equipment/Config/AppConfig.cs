@@ -1,0 +1,6 @@
+public static class AppConfig
+{
+    public const string BaseUrl = "http://localhost:8111/";
+    public const string MachineId = "LINE-01-M01";
+    public const int PollingIntervalMs = 5000;
+}
